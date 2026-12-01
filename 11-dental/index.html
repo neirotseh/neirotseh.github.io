@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Эмаль — клиника эстетической стоматологии в Москве</title>
+  <meta name="description" content="Клиника «Эмаль»: лечение под микроскопом, имплантация, виниры и элайнеры. 3D-КТ в клинике, гарантия до 10 лет, онлайн-запись.">
+  <meta name="theme-color" content="#F4F1EB">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="Эмаль — на главную">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M9 5c-3.5 0-5.5 3-5 7 .4 3 1.6 5 2.2 8.2C7 24.5 7.8 27 9.6 27c2.3 0 2.1-6.6 6.4-6.6s4.1 6.6 6.4 6.6c1.8 0 2.6-2.5 3.4-6.8.6-3.2 1.8-5.2 2.2-8.2.5-4-1.5-7-5-7-2.8 0-4.3 1.6-7 1.6S11.8 5 9 5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="logo__text">Эмаль<small>стоматология</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+      <a href="#services">Услуги и цены</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#tech">Технологии</a>
+      <a href="#doctors">Врачи</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#booking" class="btn btn--dark nav__cta">Записаться онлайн</a>
+    </nav>
+    <a href="tel:+79000000000" class="header__phone">+7 (900) 000-00-00<small>ежедневно 9:00–21:00</small></a>
+    <a href="#booking" class="btn btn--dark header__cta">Записаться</a>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow"><span class="dot"></span>Москва · 4 минуты от м. Маяковская</p>
+        <h1 class="hero__title">Спокойное лечение.<br><em>Честная улыбка.</em></h1>
+        <p class="hero__lead">Клиника эстетической стоматологии «Эмаль». Лечим под микроскопом, планируем по 3D-снимку и даем письменную гарантию до 10 лет. Без навязанных услуг — только план, который вы понимаете.</p>
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn--accent btn--lg">Записаться на консультацию</a>
+          <a href="#calc" class="btn btn--ghost btn--lg">Рассчитать стоимость</a>
+        </div>
+        <ul class="hero__facts">
+          <li><b>14 лет</b><span>работаем в центре Москвы</span></li>
+          <li><b>4,9</b><span>оценка по 1 860 отзывам</span></li>
+          <li><b>до 10 лет</b><span>гарантия на имплантаты</span></li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <div class="hero__photo ph">
+          <img src="img/01-hero.jpg" alt="Пациентка клиники улыбается" width="1200" height="800" fetchpriority="high">
+        </div>
+        <div class="hero__chip hero__chip--a">
+          <span class="chip-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+          <span><b>3D-КТ за 5 минут</b><small>прямо в клинике</small></span>
+        </div>
+        <div class="hero__chip hero__chip--b">
+          <span class="stars" aria-label="Оценка 4,9 из 5">★★★★★</span>
+          <span><b>«Впервые не страшно»</b><small>Ирина, лечение каналов</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ДОВЕРИЕ -->
+  <section class="trust" aria-label="Почему нам доверяют">
+    <div class="wrap trust__grid">
+      <div class="trust__item reveal">
+        <span class="trust__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+        <b>Лицензия Минздрава</b>
+        <span>№ Л041-00000-77/00000000, все документы — на ресепшене и по запросу</span>
+      </div>
+      <div class="trust__item reveal">
+        <span class="trust__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+        <b>Письменная гарантия</b>
+        <span>1 год на пломбы, 5 лет на коронки и виниры, 10 лет на имплантаты</span>
+      </div>
+      <div class="trust__item reveal">
+        <span class="trust__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3v3 M12 18v3 M3 12h3 M18 12h3 M5.6 5.6l2.1 2.1 M16.3 16.3l2.1 2.1 M5.6 18.4l2.1-2.1 M16.3 7.7l2.1-2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+        <b>Стерилизация класса B</b>
+        <span>Автоклав, крафт-пакеты вскрываем при вас, журнал контроля открыт</span>
+      </div>
+      <div class="trust__item reveal">
+        <span class="trust__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4z M8 21h8 M12 17v4 M7 11h3 M7 14h6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+        <b>Фиксированная смета</b>
+        <span>Цена в плане лечения не меняется, даже если работа заняла больше времени</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- АКЦИЯ -->
+  <section class="promo" id="promo">
+    <div class="wrap">
+      <div class="promo__card reveal">
+        <div class="promo__text">
+          <p class="eyebrow eyebrow--light">Только до 31 декабря</p>
+          <h2 class="promo__title">Первичная консультация с <span class="nw">3D-снимком</span> — <span class="promo__price"><s>4 900 ₽</s> 0 ₽</span></h2>
+          <p>Осмотр врача, компьютерная томография всей челюсти и письменный план лечения с двумя вариантами по бюджету. Час времени — и вы точно знаете, что нужно, а что можно не делать.</p>
+          <ul class="promo__list">
+            <li>Осмотр и фотопротокол улыбки</li>
+            <li>3D-КТ с расшифровкой врача</li>
+            <li>План лечения и смета на руки</li>
+          </ul>
+        </div>
+        <div class="promo__side">
+          <div class="promo__timer" aria-live="polite">
+            <span class="promo__label">До конца акции</span>
+            <div class="promo__count" id="countdown">
+              <span><b data-t="d">00</b><small>дней</small></span>
+              <span><b data-t="h">00</b><small>часов</small></span>
+              <span><b data-t="m">00</b><small>минут</small></span>
+            </div>
+          </div>
+          <a href="#booking" class="btn btn--accent btn--lg btn--block" data-service="consult">Записаться бесплатно</a>
+          <small class="promo__note">Осталось 12 мест на эту неделю</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Услуги и цены</p>
+        <h2 class="h2">Цены «от» — честные.<br>Итог — в плане лечения.</h2>
+        <p class="head__sub">Стоимость зависит от клинической ситуации. На консультации врач покажет снимок и назовет точную сумму до начала лечения.</p>
+      </div>
+
+      <div class="tabs reveal" role="tablist" aria-label="Направления">
+        <button class="tab is-active" role="tab" aria-selected="true" data-tab="therapy">Терапия</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="implant">Имплантация</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="aesthetic">Эстетика</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="ortho">Ортодонтия</button>
+      </div>
+
+      <div class="price" id="priceList">
+        <div class="price__group is-active" data-panel="therapy" role="tabpanel">
+          <div class="price__row"><div><b>Профессиональная гигиена</b><span>ультразвук, Air Flow, полировка, фторирование</span></div><em>от 7 900 ₽</em></div>
+          <div class="price__row"><div><b>Лечение кариеса</b><span>светоотверждаемая пломба, моделирование анатомии</span></div><em>от 6 500 ₽</em></div>
+          <div class="price__row"><div><b>Лечение каналов под микроскопом</b><span>одноканальный зуб, включая временную пломбу</span></div><em>от 18 000 ₽</em></div>
+          <div class="price__row"><div><b>Перелечивание каналов</b><span>распломбировка, извлечение штифтов и фрагментов</span></div><em>от 26 000 ₽</em></div>
+          <div class="price__row"><div><b>Реставрация зуба</b><span>художественная, композит премиум-класса</span></div><em>от 12 500 ₽</em></div>
+        </div>
+        <div class="price__group" data-panel="implant" role="tabpanel">
+          <div class="price__row"><div><b>Имплантат под ключ</b><span>имплантат Швейцарии, абатмент, циркониевая коронка</span></div><em>от 98 000 ₽</em></div>
+          <div class="price__row"><div><b>Удаление зуба</b><span>простое, с анестезией</span></div><em>от 4 900 ₽</em></div>
+          <div class="price__row"><div><b>Удаление зуба мудрости</b><span>сложное, с разрезом и швами</span></div><em>от 12 000 ₽</em></div>
+          <div class="price__row"><div><b>Синус-лифтинг</b><span>открытый, с костным материалом</span></div><em>от 55 000 ₽</em></div>
+          <div class="price__row"><div><b>Все зубы на 4 имплантатах</b><span>одна челюсть, временный протез за 1 день</span></div><em>от 420 000 ₽</em></div>
+        </div>
+        <div class="price__group" data-panel="aesthetic" role="tabpanel">
+          <div class="price__row"><div><b>Керамический винир</b><span>прессованная керамика, цифровой дизайн улыбки</span></div><em>от 45 000 ₽</em></div>
+          <div class="price__row"><div><b>Коронка из диоксида циркония</b><span>фрезеровка в своей лаборатории</span></div><em>от 38 000 ₽</em></div>
+          <div class="price__row"><div><b>Отбеливание в клинике</b><span>одна процедура, 3 сеанса по 15 минут</span></div><em>от 29 000 ₽</em></div>
+          <div class="price__row"><div><b>Цифровой дизайн улыбки</b><span>3D-модель и примерка будущих зубов</span></div><em>от 15 000 ₽</em></div>
+        </div>
+        <div class="price__group" data-panel="ortho" role="tabpanel">
+          <div class="price__row"><div><b>Элайнеры</b><span>полный курс, все каппы и контрольные визиты</span></div><em>от 220 000 ₽</em></div>
+          <div class="price__row"><div><b>Брекет-система керамическая</b><span>на две челюсти, установка</span></div><em>от 140 000 ₽</em></div>
+          <div class="price__row"><div><b>Брекет-система металлическая</b><span>на две челюсти, установка</span></div><em>от 95 000 ₽</em></div>
+          <div class="price__row"><div><b>Ретейнер</b><span>несъемный, на одну челюсть</span></div><em>от 12 000 ₽</em></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР -->
+  <section class="section section--tint" id="calc">
+    <div class="wrap calc">
+      <div class="calc__intro reveal">
+        <p class="eyebrow">Калькулятор</p>
+        <h2 class="h2">Сколько это будет стоить</h2>
+        <p class="head__sub">Выберите услугу и количество — увидите ориентир и платеж в рассрочку 0% без переплаты. Точная сумма — после 3D-диагностики.</p>
+        <ul class="calc__perks">
+          <li>Рассрочка от банка-партнера, без первого взноса</li>
+          <li>Оплата частями по этапам лечения</li>
+          <li>Налоговый вычет 13% — документы готовим сами</li>
+        </ul>
+      </div>
+
+      <form class="calc__box reveal" id="calcForm" onsubmit="return false">
+        <fieldset class="calc__field">
+          <legend>Услуга</legend>
+          <div class="pills" id="calcServices">
+            <label class="pill"><input type="radio" name="svc" value="implant" checked><span>Имплантат под ключ</span></label>
+            <label class="pill"><input type="radio" name="svc" value="veneer"><span>Виниры</span></label>
+            <label class="pill"><input type="radio" name="svc" value="crown"><span>Коронки</span></label>
+            <label class="pill"><input type="radio" name="svc" value="canal"><span>Лечение каналов</span></label>
+            <label class="pill"><input type="radio" name="svc" value="aligner"><span>Элайнеры</span></label>
+          </div>
+        </fieldset>
+
+        <div class="calc__field calc__qty" id="qtyField">
+          <span class="calc__label" id="qtyLabel">Количество зубов</span>
+          <div class="stepper">
+            <button type="button" id="qtyMinus" aria-label="Меньше">−</button>
+            <output id="qtyOut" aria-live="polite">1</output>
+            <button type="button" id="qtyPlus" aria-label="Больше">+</button>
+          </div>
+        </div>
+
+        <div class="calc__field">
+          <span class="calc__label">Срок рассрочки</span>
+          <div class="seg" id="termSeg">
+            <label><input type="radio" name="term" value="6"><span>6 мес</span></label>
+            <label><input type="radio" name="term" value="12" checked><span>12 мес</span></label>
+            <label><input type="radio" name="term" value="24"><span>24 мес</span></label>
+          </div>
+        </div>
+
+        <div class="calc__result">
+          <div>
+            <span class="calc__label">Ориентир стоимости</span>
+            <p class="calc__sum">от <b id="sumOut">98 000</b> ₽</p>
+            <p class="calc__desc" id="calcDesc">Имплантат, абатмент и циркониевая коронка</p>
+          </div>
+          <div class="calc__month">
+            <span class="calc__label">В месяц</span>
+            <p>от <b id="monthOut">8 167</b> ₽</p>
+          </div>
+        </div>
+        <a href="#booking" class="btn btn--dark btn--lg btn--block" id="calcCta">Записаться на точный расчет</a>
+      </form>
+    </div>
+  </section>
+
+  <!-- ТЕХНОЛОГИИ -->
+  <section class="section" id="tech">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Технологии</p>
+        <h2 class="h2">Видим больше —<br>лечим точнее</h2>
+      </div>
+      <div class="tech">
+        <figure class="tech__big ph reveal">
+          <img src="img/07-cabinet.jpg" alt="Кабинет с операционным микроскопом" loading="lazy" decoding="async" width="1200" height="800">
+          <figcaption>Каждый кабинет оснащен операционным микроскопом — увеличение до 25 раз</figcaption>
+        </figure>
+        <div class="tech__list">
+          <article class="tech__card reveal">
+            <span class="tech__num">01</span>
+            <h3>3D-КТ в клинике</h3>
+            <p>Компьютерный томограф с низкой дозой облучения. Снимок за 5 минут, без поездок в диагностический центр.</p>
+          </article>
+          <article class="tech__card reveal">
+            <span class="tech__num">02</span>
+            <h3>Лечение под микроскопом</h3>
+            <p>Находим и проходим все каналы, сохраняем здоровые ткани. Зубы, от которых отказались, часто удается спасти.</p>
+          </article>
+          <article class="tech__card reveal">
+            <span class="tech__num">03</span>
+            <h3>Цифровой протокол</h3>
+            <p>Вместо слепочной массы — интраоральный сканер. Коронки и виниры моделируем в 3D и показываем до изготовления.</p>
+          </article>
+          <article class="tech__card reveal">
+            <span class="tech__num">04</span>
+            <h3>Навигационная имплантация</h3>
+            <p>Хирургический шаблон по 3D-модели: имплантат встает в запланированную точку с точностью до 0,2 мм.</p>
+          </article>
+        </div>
+        <figure class="tech__small ph reveal">
+          <img src="img/08-tech.jpg" alt="Интраоральный 3D-сканер" loading="lazy" decoding="async" width="1200" height="800">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ВРАЧИ -->
+  <section class="section section--tint" id="doctors">
+    <div class="wrap">
+      <div class="head head--row reveal">
+        <div>
+          <p class="eyebrow">Врачи</p>
+          <h2 class="h2">Команда, к которой<br>возвращаются семьями</h2>
+        </div>
+        <p class="head__sub">Каждый врач ведет пациента от консультации до гарантийных осмотров. Сложные случаи разбираем на консилиуме.</p>
+      </div>
+      <div class="docs">
+        <article class="doc reveal">
+          <div class="doc__photo ph"><img src="img/02-doctor-main.jpg" alt="Андрей Викторович Соболев" loading="lazy" decoding="async" width="800" height="1000"></div>
+          <div class="doc__body">
+            <span class="doc__exp">Стаж 22 года</span>
+            <h3>Андрей Соболев</h3>
+            <p>Главный врач, стоматолог-ортопед. Комплексная реабилитация, виниры и коронки</p>
+            <button class="doc__btn" data-doctor="sobolev">Записаться<span class="doc__more"> к врачу</span> →</button>
+          </div>
+        </article>
+        <article class="doc reveal">
+          <div class="doc__photo ph"><img src="img/05-doctor-surgeon.jpg" alt="Тимур Русланович Алиев" loading="lazy" decoding="async" width="800" height="1000"></div>
+          <div class="doc__body">
+            <span class="doc__exp">Стаж 16 лет</span>
+            <h3>Тимур Алиев</h3>
+            <p>Хирург-имплантолог, к. м. н. Навигационная имплантация, костная пластика</p>
+            <button class="doc__btn" data-doctor="aliev">Записаться<span class="doc__more"> к врачу</span> →</button>
+          </div>
+        </article>
+        <article class="doc reveal">
+          <div class="doc__photo ph"><img src="img/03-doctor-woman.jpg" alt="Елена Сергеевна Мирская" loading="lazy" decoding="async" width="800" height="1000"></div>
+          <div class="doc__body">
+            <span class="doc__exp">Стаж 13 лет</span>
+            <h3>Елена Мирская</h3>
+            <p>Стоматолог-терапевт, эндодонтист. Лечение каналов под микроскопом</p>
+            <button class="doc__btn" data-doctor="mirskaya">Записаться<span class="doc__more"> к врачу</span> →</button>
+          </div>
+        </article>
+        <article class="doc reveal">
+          <div class="doc__photo ph"><img src="img/04-doctor-ortho.jpg" alt="Ольга Андреевна Левина" loading="lazy" decoding="async" width="800" height="1000"></div>
+          <div class="doc__body">
+            <span class="doc__exp">Стаж 9 лет</span>
+            <h3>Ольга Левина</h3>
+            <p>Врач-ортодонт. Элайнеры и брекеты для взрослых, исправление прикуса</p>
+            <button class="doc__btn" data-doctor="levina">Записаться<span class="doc__more"> к врачу</span> →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="head head--row reveal">
+        <div>
+          <p class="eyebrow">Отзывы</p>
+          <h2 class="h2">Улыбки наших пациентов</h2>
+        </div>
+        <div class="rating">
+          <b>4,9</b>
+          <span><span class="stars">★★★★★</span>1 860 отзывов на независимых площадках</span>
+        </div>
+      </div>
+      <div class="reviews">
+        <figure class="rev rev--photo ph reveal">
+          <img src="img/09-smile-man.jpg" alt="Пациент после протезирования" loading="lazy" decoding="async" width="800" height="1000">
+          <figcaption><b>Сергей, 52 года</b>Имплантация и 6 коронок</figcaption>
+        </figure>
+        <blockquote class="rev reveal">
+          <span class="stars">★★★★★</span>
+          <p>Двадцать лет боялся стоматологов. Тимур Русланович сначала просто все объяснил на 3D-снимке, без давления. Поставили два имплантата за один визит, на следующий день вышел на работу.</p>
+          <footer><b>Сергей Ковалев</b><span>имплантация, ноябрь 2026</span></footer>
+        </blockquote>
+        <blockquote class="rev reveal">
+          <span class="stars">★★★★★</span>
+          <p>В другой клинике сказали удалять зуб. Елена Сергеевна перелечила каналы под микроскопом — прошел уже год, зуб на месте. Смета совпала до рубля.</p>
+          <footer><b>Ирина Белова</b><span>перелечивание каналов, октябрь 2026</span></footer>
+        </blockquote>
+        <blockquote class="rev reveal">
+          <span class="stars">★★★★★</span>
+          <p>Выпрямляла зубы элайнерами 11 месяцев. Ольга Андреевна показала финальный результат в 3D еще до старта — получилось ровно так. Никто на работе не заметил капп.</p>
+          <footer><b>Дарья Миронова</b><span>элайнеры, сентябрь 2026</span></footer>
+        </blockquote>
+        <figure class="rev rev--photo ph reveal">
+          <img src="img/10-smile-woman.jpg" alt="Пациентка с элайнером" loading="lazy" decoding="async" width="800" height="1000">
+          <figcaption><b>Дарья, 27 лет</b>Элайнеры, 11 месяцев</figcaption>
+        </figure>
+        <blockquote class="rev reveal">
+          <span class="stars">★★★★★</span>
+          <p>Делала виниры на 8 зубов. Сначала примерили временные, поправили форму вместе с Андреем Викторовичем. Улыбка естественная, не «голливудская», как я и хотела.</p>
+          <footer><b>Анна Гордеева</b><span>виниры, август 2026</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЗАПИСЬ -->
+  <section class="section section--dark" id="booking">
+    <div class="wrap book">
+      <div class="book__intro reveal">
+        <p class="eyebrow eyebrow--light">Онлайн-запись</p>
+        <h2 class="h2">Запись за минуту</h2>
+        <p>Выберите услугу, врача и удобное время. Администратор перезвонит в течение 15 минут, чтобы подтвердить визит.</p>
+        <figure class="book__photo ph">
+          <img src="img/06-reception.jpg" alt="Ресепшен клиники" loading="lazy" decoding="async" width="1200" height="800">
+        </figure>
+      </div>
+
+      <div class="wiz reveal" id="wizard">
+        <div class="wiz__top">
+          <ol class="wiz__steps" id="wizSteps">
+            <li class="is-current">Услуга</li><li>Врач</li><li>Время</li><li>Контакты</li>
+          </ol>
+          <div class="wiz__bar"><span id="wizBar"></span></div>
+        </div>
+
+        <div class="wiz__viewport">
+          <!-- шаг 1 -->
+          <div class="wiz__step is-active" data-step="1">
+            <h3 class="wiz__title">Что вас беспокоит?</h3>
+            <div class="opts" id="optService">
+              <button type="button" class="opt" data-value="consult" data-label="Консультация и 3D-КТ"><b>Консультация и <span class="nw">3D-КТ</span></b><span>0 ₽ по акции</span></button>
+              <button type="button" class="opt" data-value="therapy" data-label="Лечение зубов"><b>Лечение зубов</b><span>кариес, каналы, боль</span></button>
+              <button type="button" class="opt" data-value="hygiene" data-label="Гигиена"><b>Гигиена</b><span>чистка, Air Flow</span></button>
+              <button type="button" class="opt" data-value="implant" data-label="Имплантация"><b>Имплантация</b><span>восстановить зубы</span></button>
+              <button type="button" class="opt" data-value="aesthetic" data-label="Эстетика"><b>Эстетика</b><span>виниры, отбеливание</span></button>
+              <button type="button" class="opt" data-value="ortho" data-label="Ортодонтия"><b>Ортодонтия</b><span>элайнеры, брекеты</span></button>
+            </div>
+          </div>
+
+          <!-- шаг 2 -->
+          <div class="wiz__step" data-step="2">
+            <h3 class="wiz__title">Выберите врача</h3>
+            <div class="opts opts--docs" id="optDoctor">
+              <button type="button" class="opt opt--doc" data-value="any" data-label="Любой подходящий врач"><span class="opt__ava opt__ava--any" aria-hidden="true">?</span><b>Любой врач</b><span>подберем по задаче</span></button>
+              <button type="button" class="opt opt--doc" data-value="sobolev" data-label="Андрей Соболев" data-for="consult aesthetic"><img class="opt__ava" src="img/02-doctor-main.jpg" alt="" loading="lazy" decoding="async"><b>Андрей Соболев</b><span>ортопед</span></button>
+              <button type="button" class="opt opt--doc" data-value="aliev" data-label="Тимур Алиев" data-for="consult implant"><img class="opt__ava" src="img/05-doctor-surgeon.jpg" alt="" loading="lazy" decoding="async"><b>Тимур Алиев</b><span>имплантолог</span></button>
+              <button type="button" class="opt opt--doc" data-value="mirskaya" data-label="Елена Мирская" data-for="consult therapy hygiene"><img class="opt__ava" src="img/03-doctor-woman.jpg" alt="" loading="lazy" decoding="async"><b>Елена Мирская</b><span>терапевт</span></button>
+              <button type="button" class="opt opt--doc" data-value="levina" data-label="Ольга Левина" data-for="consult ortho"><img class="opt__ava" src="img/04-doctor-ortho.jpg" alt="" loading="lazy" decoding="async"><b>Ольга Левина</b><span>ортодонт</span></button>
+            </div>
+          </div>
+
+          <!-- шаг 3 -->
+          <div class="wiz__step" data-step="3">
+            <h3 class="wiz__title">Когда удобно прийти?</h3>
+            <div class="days" id="optDay"></div>
+            <div class="slots" id="optTime"></div>
+          </div>
+
+          <!-- шаг 4 -->
+          <div class="wiz__step" data-step="4">
+            <h3 class="wiz__title">Как с вами связаться?</h3>
+            <form class="wiz__form" id="bookForm" novalidate>
+              <label class="field"><span>Имя</span><input type="text" name="name" autocomplete="given-name" placeholder="Как к вам обращаться" required></label>
+              <label class="field"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+              <label class="check"><input type="checkbox" name="agree" checked required><span>Согласен на обработку персональных данных</span></label>
+              <div class="summary" id="summary"></div>
+              <p class="form-err" id="bookErr" role="alert"></p>
+              <button type="submit" class="btn btn--accent btn--lg btn--block">Подтвердить запись</button>
+            </form>
+          </div>
+
+          <!-- спасибо -->
+          <div class="wiz__step wiz__done" data-step="5">
+            <svg class="done-ico" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 33l8 8 16-17" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="wiz__title">Спасибо, вы записаны!</h3>
+            <p id="doneText">Администратор перезвонит в течение 15 минут и подтвердит визит.</p>
+            <button type="button" class="btn btn--ghost-light" id="wizRestart">Записать еще одного человека</button>
+          </div>
+        </div>
+
+        <div class="wiz__nav" id="wizNav">
+          <button type="button" class="wiz__back" id="wizBack" disabled>← Назад</button>
+          <button type="button" class="btn btn--accent" id="wizNext" disabled>Далее</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap faq">
+      <div class="head reveal">
+        <p class="eyebrow">Вопросы</p>
+        <h2 class="h2">Частые вопросы</h2>
+        <p class="head__sub">Не нашли ответ — напишите в мессенджер, врач ответит в течение часа.</p>
+        <a href="https://t.me/example" class="btn btn--ghost">Написать в Telegram</a>
+      </div>
+      <div class="faq__list">
+        <details class="qa reveal">
+          <summary>Будет ли больно?</summary>
+          <div class="qa__a"><p>Нет. Используем современные анестетики и компьютерную анестезию — укол практически не ощущается. Для тревожных пациентов возможно лечение в седации под контролем анестезиолога.</p></div>
+        </details>
+        <details class="qa reveal">
+          <summary>Почему цена «от» и может ли она вырасти?</summary>
+          <div class="qa__a"><p>Цена «от» — минимальная стоимость для простого случая. После 3D-диагностики вы получаете смету, и она фиксируется в договоре. Если работа окажется сложнее, разница — за наш счет.</p></div>
+        </details>
+        <details class="qa reveal">
+          <summary>Как работает рассрочка?</summary>
+          <div class="qa__a"><p>Рассрочка 0% от банка-партнера на 6–24 месяца, без первого взноса и переплаты. Оформление занимает 15 минут прямо в клинике, нужен только паспорт.</p></div>
+        </details>
+        <details class="qa reveal">
+          <summary>Можно ли получить налоговый вычет?</summary>
+          <div class="qa__a"><p>Да. Вернуть можно 13% от стоимости лечения — до 19 500 ₽ в год, а за дорогостоящее лечение без ограничения суммы. Справку и копию лицензии готовим за 3 рабочих дня.</p></div>
+        </details>
+        <details class="qa reveal">
+          <summary>Сколько служит имплантат и что входит в гарантию?</summary>
+          <div class="qa__a"><p>При правильном уходе — десятилетиями. Мы даем 10 лет гарантии на имплантат и 5 лет на коронку при условии профгигиены раз в полгода. Если имплантат не прижился — переустановим бесплатно.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="section section--tint" id="contacts">
+    <div class="wrap contacts">
+      <div class="contacts__info reveal">
+        <p class="eyebrow">Контакты</p>
+        <h2 class="h2">Приходите знакомиться</h2>
+        <dl class="contacts__list">
+          <div><dt>Адрес</dt><dd>Москва, Тверской район, 4 минуты пешком от м. Маяковская. Своя парковка для пациентов</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+79000000000">+7 (900) 000-00-00</a></dd></div>
+          <div><dt>Мессенджеры</dt><dd><a href="https://t.me/example">Telegram @example</a></dd></div>
+          <div><dt>Часы работы</dt><dd>Ежедневно 9:00–21:00, острая боль — в день обращения</dd></div>
+        </dl>
+        <form class="callback" id="callbackForm" novalidate>
+          <p class="callback__title">Перезвоним за 15 минут</p>
+          <div class="callback__row">
+            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" aria-label="Телефон" required>
+            <button type="submit" class="btn btn--dark">Жду звонка</button>
+          </div>
+          <p class="callback__msg" id="callbackMsg" role="status"></p>
+        </form>
+      </div>
+      <div class="map reveal" aria-label="Схема проезда">
+        <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="460" fill="#E6E2DA"/>
+          <g fill="#DCD7CD">
+            <rect x="30" y="30" width="150" height="110" rx="6"/><rect x="210" y="30" width="120" height="110" rx="6"/><rect x="360" y="30" width="210" height="110" rx="6"/>
+            <rect x="30" y="180" width="150" height="120" rx="6"/><rect x="360" y="180" width="90" height="120" rx="6"/><rect x="480" y="180" width="90" height="120" rx="6"/>
+            <rect x="30" y="340" width="230" height="100" rx="6"/><rect x="290" y="340" width="280" height="100" rx="6"/>
+          </g>
+          <rect x="210" y="180" width="120" height="120" rx="6" fill="#CFD9D3"/>
+          <g stroke="#FBFAF7" stroke-width="14" fill="none">
+            <path d="M0 160H600"/><path d="M195 0V460"/><path d="M345 0V460"/><path d="M0 320H600"/>
+          </g>
+          <path d="M470 160V320" stroke="#FBFAF7" stroke-width="8"/>
+          <path d="M470 160H345V240H300" stroke="#C9774F" stroke-width="3" stroke-dasharray="6 7" fill="none" stroke-linecap="round"/>
+          <circle cx="470" cy="160" r="12" fill="#1B2733"/><text x="470" y="165" font-size="13" font-family="Onest, sans-serif" fill="#fff" text-anchor="middle">М</text>
+          <circle class="map__pulse" cx="270" cy="240" r="30" fill="#C9774F" fill-opacity=".35"/>
+          <circle cx="270" cy="240" r="12" fill="#1B2733" stroke="#FBFAF7" stroke-width="5"/>
+        </svg>
+        <div class="map__card"><b>Эмаль</b><span>4 минуты от метро · парковка</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div>
+      <a href="#top" class="logo logo--light"><span class="logo__text">Эмаль<small>стоматология</small></span></a>
+      <p class="footer__legal">ООО «Эмаль Клиник». Лицензия на медицинскую деятельность № Л041-00000-77/00000000. Имеются противопоказания, необходима консультация специалиста.</p>
+    </div>
+    <div class="footer__links">
+      <a href="#services">Услуги и цены</a><a href="#doctors">Врачи</a><a href="#booking">Запись</a><a href="#faq">Вопросы</a>
+    </div>
+    <p class="footer__copy">© 2026 «Эмаль». Москва, +7 (900) 000-00-00</p>
+  </div>
+</footer>
+
+<a href="#booking" class="mbar" id="mbar">Записаться онлайн<small>консультация 0 ₽</small></a>
+
+<script src="script.js"></script>
+</body>
+</html>
