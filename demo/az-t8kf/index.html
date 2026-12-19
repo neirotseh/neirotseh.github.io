@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>Азимут — подбор фанеры · Концепт</title>
+<style>
+*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}body{font:16px/1.45 Arial,sans-serif;color:var(--ink);background:var(--paper)}button,input,select{font:inherit;color:inherit;max-width:100%;min-width:0}button,select{cursor:pointer}button{border:none;font-weight:bold;transition:.18s}button:hover{filter:brightness(1.1)}button:active{transform:translateY(2px)}input,select,button{min-height:46px}input,select{width:100%;font-size:16px;background:white;border:1px solid #35302344;border-radius:6px;padding:10px 12px}label{display:block;font-size:14px}label input,label select{display:block;margin-top:6px}small{font-size:13px}header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px}footer{padding:24px 0;flex-wrap:wrap;font-size:13px}header small{border:1px solid currentColor;border-radius:60px;padding:4px 12px;font-size:12px;text-align:center}#result{user-select:all;overflow-wrap:anywhere}#copy{padding:12px 18px}svg{display:block;width:100%;height:auto}h1{line-height:1;letter-spacing:-.045em}main>*{min-width:0}
+
+:root{--ink:#153a34;--paper:#f4f3ed}body{width:min(1180px,91%);margin:auto}header{border-bottom:1px solid #b9c7bf;padding:20px 0}header b{font-size:26px;letter-spacing:-1px;display:flex;align-items:center;gap:10px}header i{width:32px;height:28px;background:#c7502d;clip-path:polygon(50% 0,100% 100%,72% 100%,50% 50%,25% 100%,0 100%)}main{display:grid;grid-template-columns:1fr 1.13fr;gap:6%;margin:5% 0}h1{font-size:clamp(44px,5.7vw,78px);margin:18px 0 32px}em{font:600 12px monospace;letter-spacing:.12em;text-transform:uppercase;color:#a13e22}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
+figure{color:#fff9e8;background-color:#163e38;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:27px 27px;border-radius:14px;padding:24px}figcaption,.summary{display:flex;justify-content:space-between;align-items:center;gap:10px}figcaption{font:13px monospace}.summary{border-top:1px solid #ffffff4a;padding-top:12px}.summary b{font-size:clamp(32px,4vw,60px);letter-spacing:-.05em}.summary span{text-align:right}.tip{font-size:14px;margin-top:20px;color:#4a625c}section{background:#fff;padding:24px;display:flex;align-items:center;gap:30px;justify-content:space-between;border-radius:12px}section button{background:#bd4421;color:white;border-radius:6px;flex-shrink:0}#result{margin-top:7px}
+@media(max-width:780px){main{display:block;margin:30px 0 16px}figure{margin-top:22px;padding:16px}section{display:block;padding:18px}section button{width:100%;margin-top:15px}header b{font-size:21px}h1{margin:10px 0 22px}header{padding:14px 0}}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head>
+<body>
+<header><b><i></i>АЗИМУТ</b><small>Демо сайта</small></header>
+<main><div><em>Екатеринбург　/　Фанера 15 мм</em><h1>Сколько листов<br>понадобится?</h1>
+<div class="row"><label>Площадь, м²<input type="number" id="area" min="0.01" max="100000" value="36" step="0.01"></label><label>Запас<select id="extra"><option value="0">Без запаса</option><option value="5">5 %</option><option value="10" selected>10 %</option><option value="15">15 %</option></select></label></div>
+<label>Формат и сорт листа<select id="size"><option value="2440">2440 × 1525 мм · 2/3, шлифованный</option><option value="1525">1525 × 1525 мм · 4/4, нешлифованный</option></select></label>
+<p class="tip">Оценка по площади с округлением до целого листа. Схему раскроя и наличие нужно уточнить у поставщика.</p></div>
+<figure><figcaption><span>ФАНЕРА / 15 ММ</span><span id="unit"></span></figcaption>
+<svg viewBox="0 0 450 268" aria-hidden="true"><defs><pattern id="grain" width="170" height="60" patternUnits="userSpaceOnUse"><rect width="170" height="60" fill="#e7b97f"/><path d="M0 5 Q34 6 68 11T170 5 M0 23 Q40 16 80 25T170 23 M0 31 C100 18 133 42 170 31 M0 55 Q80 48 170 55" fill="none" stroke="#ac642c" opacity=".45"/><ellipse cx="56" cy="40" rx="29" ry="5" fill="none" stroke="#ae673b" opacity=".5"/><ellipse cx="56" cy="40" rx="12" ry="2" fill="#ba7843"/></pattern></defs>
+<g transform="translate(225 134)"><g id="stack"></g><g id="marks" stroke="#f5ebcf" stroke-width="1" fill="none"></g>
+<g fill="#fff4d3" font-size="15" font-family="monospace" text-anchor="middle"><text id="long"></text><text id="short">1525</text></g></g></svg>
+<div class="summary"><b id="count"></b><span id="total"></span></div></figure></main>
+<section><div><em>Запрос в отдел продаж</em><p id="result" aria-live="polite"></p></div><button id="copy">Скопировать запрос</button></section>
+<footer>Демонстрационный расчет · Отправки данных нет</footer>
+<script>
+const el=id=>document.getElementById(id),val=id=>el(id).value;
+
+const fmt=n=>n.toLocaleString('ru-RU',{maximumFractionDigits:3});
+function update(){
+ const length=+val('size'),unit=length*1525/1e6,area=+val('area'),reserve=+val('extra'),n=Math.ceil(area*(100+reserve)/100/unit-1e-10);
+ const x=length===2440?121:79,y=80,a=x*.52,b=y*.52;
+ const points=[[-x+y,-a-b],[x+y,a-b],[x-y,a+b],[-x-y,-a+b]].map(p=>p.join(',')).join(' ');
+ el('stack').innerHTML=[19,17,14,12,9,7,4,2,0].map((t,i)=>'<polygon points="'+points+'" transform="translate(0 '+t+')" fill="'+(t?(i%2?'#efc58c':'#99582f'):'url(#grain)')+'"/>').join('');
+ el('marks').innerHTML='<path d="M'+(-x+y+8)+' '+(-a-b-14)+'l'+2*x+' '+2*a+' M'+(-x+y-8)+' '+(-a-b-14)+'l-160 '+2*b+'"/>';
+ el('long').setAttribute('transform','translate(94 '+(-b-23)+') rotate(27.47)');el('long').textContent=length;
+ el('short').setAttribute('transform','translate('+(-x-14)+' '+(-a-23)+') rotate(-27.47)');
+ el('unit').textContent=fmt(unit)+' м² / лист';
+ const valid=el('area').validity.valid&&area>0;
+ el('count').textContent=valid?n+' шт.':'—';el('total').textContent=valid?fmt(n*unit)+' м² всего':'';
+ el('result').textContent=valid?'Прошу уточнить цену и наличие фанеры 15 мм, '+el('size').selectedOptions[0].textContent+' — '+n+' шт. Площадь '+fmt(area)+' м², запас '+reserve+'%.':'Укажите площадь от 0,01 до 100 000 м².';
+ el('copy').disabled=!valid;
+}
+let reset;
+const copy=el('copy'),caption=copy.textContent;
+function refresh(){clearTimeout(reset);copy.textContent=caption;update()}
+document.addEventListener('input',refresh);
+copy.onclick=async()=>{const text=el('result').textContent;
+try{await navigator.clipboard.writeText(text);copy.textContent='Текст скопирован ✓'}catch{const r=document.createRange();r.selectNodeContents(el('result'));const s=getSelection();s.removeAllRanges();s.addRange(r);copy.textContent='Выделено для копирования'}
+reset=setTimeout(()=>copy.textContent=caption,2800)};
+refresh();
+</script></body></html>

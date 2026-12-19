@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>Мастер-Дизайн — прием автомобиля · Концепт</title>
+<style>
+*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}body{font:16px/1.45 Arial,sans-serif;color:var(--ink);background:var(--paper)}button,input,select{font:inherit;color:inherit;max-width:100%;min-width:0}button,select{cursor:pointer}button{border:none;font-weight:bold;transition:.18s}button:hover{filter:brightness(1.1)}button:active{transform:translateY(2px)}input,select,button{min-height:46px}input,select{width:100%;font-size:16px;background:white;border:1px solid #35302344;border-radius:6px;padding:10px 12px}label{display:block;font-size:14px}label input,label select{display:block;margin-top:6px}small{font-size:13px}header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px}footer{padding:24px 0;flex-wrap:wrap;font-size:13px}header small{border:1px solid currentColor;border-radius:60px;padding:4px 12px;font-size:12px;text-align:center}#result{user-select:all;overflow-wrap:anywhere}#copy{padding:12px 18px}svg{display:block;width:100%;height:auto}h1{line-height:1;letter-spacing:-.045em}main>*{min-width:0}
+
+:root{--ink:#19232c;--paper:#f1f2ef;--hot:#ff773e}header,footer,main{width:min(1140px,90%);margin:auto}header{padding:18px 0}header b{display:flex;gap:10px;align-items:center;letter-spacing:-.04em;font-size:clamp(17px,2vw,24px)}header b:before{content:"";display:block;width:32px;height:23px;background:repeating-linear-gradient(90deg,#eb561e 0 7px,transparent 7px 11px);transform:skewX(-24deg)}article{background:#101315;color:white}aside{width:min(1140px,90%);margin:auto;padding:5% 0 7%;background:linear-gradient(90deg,#101315 12%,transparent 72%),linear-gradient(0deg,#101315 0%,transparent 17%,transparent 76%,#101315),url(bay.jpg) right center/auto 115% no-repeat}aside b{color:var(--hot);font-size:12px;letter-spacing:.1em}h1{font-size:clamp(42px,5.5vw,76px);margin:18px 0 24px}aside p{max-width:325px;color:#dde1e5}main{display:grid;grid-template-columns:1.35fr 1fr;gap:4%;padding:34px 0}h2{font-size:25px;letter-spacing:-.04em;margin-bottom:18px}nav{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}nav button{background:#fff;padding:8px 15px;border-radius:4px}nav button[aria-pressed=true]{color:white;background:#182633;box-shadow:inset 0 -3px var(--hot)}label{margin:12px 0}section{background:#fff;padding:26px;border-radius:12px;display:flex;flex-direction:column}section b{color:#954021;font-size:12px;letter-spacing:.12em}#result{margin:16px 0 26px;font-size:19px}#copy{margin-top:auto;background:var(--hot);border-radius:4px}footer{border-top:1px solid #bdbdbd}
+@media(max-width:750px){aside{background-size:100% 100%,100% 100%,100% auto;background-position:center,center,right bottom;background-image:linear-gradient(#101315 0%,#101315 48%,transparent 77%),linear-gradient(0deg,#101315,transparent 10%),url(bay.jpg);padding:26px 0 39vw}aside p{font-size:15px}h1{margin:12px 0 14px}main{display:block;padding:22px 0}section{margin-top:20px;padding:20px}nav button{flex:auto;padding:7px;font-size:14px}header small{font-size:11px;padding:4px 7px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head>
+<body>
+<header><b>Мастер-Дизайн</b><small>Демо сайта</small></header>
+<article><aside><b>АВТОТЕХЦЕНТР　 /　 ЯРОСЛАВЛЬ</b><h1>Что у вас<br>с машиной?</h1><p>Опишите, что заметили в дороге. Мастеру будет проще подготовиться к осмотру.</p></aside></article>
+<main><div><h2>С чем приехали бы в сервис?</h2><nav aria-label="Причина обращения"><button aria-pressed="true">Стук</button><button>Вибрация</button><button>Плановое ТО</button><button>Сигнализация</button></nav>
+<label>Марка, модель и год<input id="car" maxlength="72" placeholder="Например, Kia Rio 2019"></label>
+<label><span id="question"></span><select id="detail"></select></label>
+<label>Уточнение по желанию<input id="note" maxlength="150" placeholder="Что еще важно знать мастеру?"></label>
+</div><section><b>СООБЩЕНИЕ МАСТЕРУ</b><p id="result" aria-live="polite"></p><button id="copy">Скопировать текст ↗</button></section></main>
+<footer>Концепт страницы сервиса · Фото для примера. Запись и отправка данных отключены.</footer>
+<script>
+const el=id=>document.getElementById(id),val=id=>el(id).value;
+
+const cases=[
+ ['Когда слышен стук?','Стук на неровностях','Стук при повороте руля','Стук при торможении','Стук при запуске двигателя'],
+ ['Когда чувствуется вибрация?','Вибрация при разгоне','Вибрация руля при торможении','Вибрация на холостом ходу'],
+ ['Что пора сделать?','Плановое ТО по пробегу','Замена масла и фильтров','Осмотр перед поездкой'],
+ ['Что нужно по сигнализации?','Установка сигнализации','Проверка автозапуска','Диагностика сигнализации']];
+const buttons=[...document.querySelectorAll('nav button')];
+function choose(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));const [q,...options]=cases[i];el('question').textContent=q;el('detail').replaceChildren(...options.map(s=>new Option(s,s)));refresh()}
+buttons.forEach((b,i)=>b.onclick=()=>choose(i));
+function update(){el('result').textContent=['Здравствуйте!',val('car').trim()?val('car').trim()+'.':'',val('detail')+'.',val('note').trim(),'Когда можно подъехать?'].filter(Boolean).join(' ')}
+document.addEventListener('DOMContentLoaded',()=>choose(0));
+let reset;
+const copy=el('copy'),caption=copy.textContent;
+function refresh(){clearTimeout(reset);copy.textContent=caption;update()}
+document.addEventListener('input',refresh);
+copy.onclick=async()=>{const text=el('result').textContent;
+try{await navigator.clipboard.writeText(text);copy.textContent='Текст скопирован ✓'}catch{const r=document.createRange();r.selectNodeContents(el('result'));const s=getSelection();s.removeAllRanges();s.addRange(r);copy.textContent='Выделено для копирования'}
+reset=setTimeout(()=>copy.textContent=caption,2800)};
+refresh();
+</script></body></html>

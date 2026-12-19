@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>VITARA — заказ на пошив · Концепт</title>
+<style>
+*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}body{font:16px/1.45 Arial,sans-serif;color:var(--ink);background:var(--paper)}button,input,select{font:inherit;color:inherit;max-width:100%;min-width:0}button,select{cursor:pointer}button{border:none;font-weight:bold;transition:.18s}button:hover{filter:brightness(1.1)}button:active{transform:translateY(2px)}input,select,button{min-height:46px}input,select{width:100%;font-size:16px;background:white;border:1px solid #35302344;border-radius:6px;padding:10px 12px}label{display:block;font-size:14px}label input,label select{display:block;margin-top:6px}small{font-size:13px}header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px}footer{padding:24px 0;flex-wrap:wrap;font-size:13px}header small{border:1px solid currentColor;border-radius:60px;padding:4px 12px;font-size:12px;text-align:center}#result{user-select:all;overflow-wrap:anywhere}#copy{padding:12px 18px}svg{display:block;width:100%;height:auto}h1{line-height:1;letter-spacing:-.045em}main>*{min-width:0}
+
+:root{--paper:#faf7f1;--ink:#392339}body{width:min(1110px,90%);margin:auto}header{padding:18px 0;border-bottom:1px solid #452c4333}header b{font:normal 27px Georgia;letter-spacing:.18em}main{display:grid;grid-template-columns:45% 1fr;gap:7%;padding:42px 0}figure{position:relative;background:#e8ded6;display:flex;flex-direction:column;justify-content:center;padding:12px;border-radius:250px 250px 12px 12px}figcaption{display:flex;justify-content:center;gap:15px;align-items:center;padding:15px 0}figcaption button{border:6px solid #e8ded6;min-height:38px;width:38px;border-radius:50%;background:var(--color)}figcaption button[aria-pressed=true]{outline:1px solid}h1{font:normal clamp(44px,5vw,70px)/.99 Georgia;letter-spacing:-.055em;margin-bottom:24px}i{color:#93554f}nav{display:flex;background:#ebe5df;padding:4px;border-radius:32px;gap:4px}nav button{flex:1;background:none;border-radius:30px;padding:6px;font-size:14px}nav button[aria-pressed=true],#copy{background:#492c46;color:#fff}#terms{font-size:15px;margin:14px 0 18px;min-height:46px}.row{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:16px}input,select{background:transparent}section{margin-top:20px;border-top:1px dashed #874b6680;padding-top:18px}#result{margin:7px 0 16px}#copy{width:100%;border-radius:36px}#fabric{transition:fill .4s}footer{border-top:1px solid #452c4333}
+@media(max-width:760px){main{display:flex;flex-direction:column;gap:20px;padding:18px 0}figure{flex-direction:row;border-radius:140px 12px 12px 140px;padding:0;align-items:center;gap:4%}svg{width:min(70%,260px)}figcaption{flex-direction:column;gap:9px}h1{margin-bottom:16px}header{padding:12px 0}header b{font-size:23px}.row{gap:9px;grid-template-columns:1fr 1fr}nav button{font-size:13px}}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head>
+<body>
+<header><b>VITARA</b><small>Демо сайта</small></header><main>
+<figure><svg viewBox="0 0 400 400" role="img" aria-label="Эскиз футболки со сменой цвета">
+<g stroke="#8e7267" stroke-dasharray="3 6" fill="none"><path d="M94 52V370M306 52V370M200 21V370M45 78H355M45 340H355"/><circle cx="200" cy="196" r="177"/></g>
+<defs><path id="tee" d="M153 67 Q200 89 247 67 L309 92 371 163 318 208 294 180 302 335 Q201 353 98 335 L106 180 82 208 29 163 91 92Z"/><pattern id="rib" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0V4" stroke="#fff" stroke-opacity=".14"/></pattern></defs>
+<use href="#tee" x="5" y="9" fill="#42273f" opacity=".13"/><use href="#tee" id="fabric"/><use href="#tee" fill="url(#rib)"/>
+<path d="M153 67 Q200 89 247 67 C241 122 159 122 153 67M91 92Q116 115 106 180L82 208Q99 174 91 92M309 92Q286 112 294 180L321 205Q300 155 309 92" fill="#281e36" opacity=".24"/>
+<path d="M143 71 C152 135 248 135 257 71M154 68C164 118 236 118 246 68 M99 325 Q200 343 301 325M36 155L89 200M364 155L311 200M91 92Q116 115 106 180M309 92Q286 112 294 180" fill="none" stroke="#fff6db" stroke-opacity=".65" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="200" y="385" text-anchor="middle" font-size="12" letter-spacing="3" fill="#634152">ЭСКИЗ　/　01</text></svg>
+<figcaption aria-label="Желаемый цвет"><button style="--color:#83495b" aria-label="Вишневый"></button><button style="--color:#657567" aria-label="Шалфейный"></button><button style="--color:#344456" aria-label="Темно-синий"></button></figcaption></figure>
+<div><h1>Ваша партия<br><i>футболок</i></h1><nav><button aria-pressed="true">Под ключ</button><button>Из вашей ткани</button></nav>
+<p id="terms"></p>
+<div class="row"><label>Размерный ряд<input id="sizes" placeholder="Например, 98–122" maxlength="50"></label><label>Тираж, шт.<input id="num" type="number" value="50" min="1" max="99999"></label></div>
+<div class="row"><label>Лекала<select id="pattern"><option>Нужны лекала</option><option>Лекала есть</option></select></label><label>Нанесение<select id="print"><option>Без нанесения</option><option>Принт</option><option>Вышивка</option></select></label></div>
+<section><small>ЗАПРОС НА РАСЧЕТ</small><p id="result" aria-live="polite"></p><button id="copy">Скопировать задание</button></section></div></main>
+<footer>Демонстрационный эскиз. Цвет для примера, условия уточняет производство. Данные остаются в браузере.</footer>
+<script>
+const el=id=>document.getElementById(id),val=id=>el(id).value;
+
+let own=false,tone;
+const modes=[...document.querySelectorAll('nav button')],colors=[...document.querySelectorAll('figcaption button')];
+modes.forEach((b,i)=>b.onclick=()=>{own=i===1;el('pattern').selectedIndex=i;refresh()});
+colors.forEach(b=>b.onclick=()=>{tone=b;refresh()});tone=colors[0];
+function update(){
+ colors.forEach(b=>b.setAttribute('aria-pressed',b===tone));el('fabric').setAttribute('fill',tone.style.getPropertyValue('--color'));
+ modes.forEach((b,i)=>b.setAttribute('aria-pressed',i===Number(own)));
+ el('terms').textContent=own?'От 20 изделий. Вы предоставляете ткань, лекала и фурнитуру. Производство берет на себя раскрой и пошив.':'Заказ от 30 000 ₽. От разработки лекал и образца до закупки ткани, пошива и упаковки.';
+ el('num').min=own?20:1;el('pattern').disabled=own;
+ const n=+val('num'),ok=el('num').validity.valid&&n>0;
+ el('result').textContent=ok?'Прошу рассчитать пошив '+(own?'из моей ткани':'под ключ')+'. Футболки, '+n+' шт. Цвет — '+tone.getAttribute('aria-label').toLowerCase()+'. '+(val('sizes').trim()?'Размеры: '+val('sizes').trim()+'. ':'Размеры уточню. ')+val('pattern')+'. '+val('print')+'.':'Укажите целый тираж от '+el('num').min+' до 99 999 шт.';
+ el('copy').disabled=!ok;
+}
+let reset;
+const copy=el('copy'),caption=copy.textContent;
+function refresh(){clearTimeout(reset);copy.textContent=caption;update()}
+document.addEventListener('input',refresh);
+copy.onclick=async()=>{const text=el('result').textContent;
+try{await navigator.clipboard.writeText(text);copy.textContent='Текст скопирован ✓'}catch{const r=document.createRange();r.selectNodeContents(el('result'));const s=getSelection();s.removeAllRanges();s.addRange(r);copy.textContent='Выделено для копирования'}
+reset=setTimeout(()=>copy.textContent=caption,2800)};
+refresh();
+</script></body></html>
